@@ -2,6 +2,24 @@
 
 For this guide, I am assuming that you are using a Windows OS and that you have successfully installed BattleTech Extended 3025-3061.
 
-We start by downloading the necessary files by pressing at **Code** tab on this webpage and choosing zip download option.
+Short version: The files in the folders _timelineEvents _and _ForcedEvents _go into equally named folders in "_BATTLETECH\MODS\BT_Extended_Timeline_" folder.
+
+**Bit more detailed explanation:** 
+
+* Start by downloading the required files. Go to the "Code" tab on this webpage and select the latest release from the right-hand scrollbar.
+
+* Once you click on the release, it will download a file called News-Events-Expanded-1.X.X.zip (where X represents a version number) to your computer.
+
+* Extract the contents of the compressed archive (zip file) into a folder named News-Events-Expanded-1.X.X. Within this folder, you will find another folder with a similar name, which contains a folder named "BT_Extended_Timeline".
+
+* Copy the "BT_Extended_Timeline" folder into the mods folder located in the same directory where your Battletech game is installed.
+
+* If you have correctly installed the BattleTech Extended 3025-3061 mod, you should already have a folder named BT_Extended_Timeline. If prompted to merge or overwrite files when updating, simply accept the prompt.
+
+![image](https://github.com/Warenwolf/News-Events-Expanded/assets/136007621/3db503fd-7f85-4876-8d5e-918e08ac1765)
+
+
+
+
 
 
