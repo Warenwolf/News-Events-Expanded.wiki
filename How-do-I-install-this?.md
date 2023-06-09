@@ -2,7 +2,7 @@
 
 For this guide, I am assuming that you are using a Windows OS and that you have successfully installed BattleTech Extended 3025-3061.
 
-Short version: The files in the folders _timelineEvents _and _ForcedEvents _go into equally named folders in "_BATTLETECH\MODS\BT_Extended_Timeline_" folder.
+Short version: The files in the folders _timelineEvents_ and _ForcedEvents_ go into equally named folders in "_BATTLETECH\MODS\BT_Extended_Timeline_" folder.
 
 **Bit more detailed explanation:** 
 
@@ -14,9 +14,10 @@ Short version: The files in the folders _timelineEvents _and _ForcedEvents _go i
 
 * Copy the "BT_Extended_Timeline" folder into the mods folder located in the same directory where your Battletech game is installed.
 
-* If you have correctly installed the BattleTech Extended 3025-3061 mod, you should already have a folder named BT_Extended_Timeline. If prompted to merge or overwrite files when updating, simply accept the prompt.
+* If you have correctly installed the BattleTech Extended 3025-3061 mod, you should already have a folder named BT_Extended_Timeline. If prompted to merge or overwrite files when updating, simply accept the prompt:
 
-![image](https://github.com/Warenwolf/News-Events-Expanded/assets/136007621/3db503fd-7f85-4876-8d5e-918e08ac1765)
+
+<img src="https://github.com/Warenwolf/News-Events-Expanded/assets/136007621/3db503fd-7f85-4876-8d5e-918e08ac1765" width="450" height="296">
 
 
 
