@@ -2,7 +2,7 @@
 
 For this guide, I am assuming that you are using a Windows OS and that you have successfully installed BattleTech Extended 3025-3061.
 
-Short version: The files in the folders _timelineEvents_ and _ForcedEvents_ go into equally named folders in "_BATTLETECH\MODS\BT_Extended_Timeline_" folder.
+Short version: The files in the folders _timelineEvents_, _illustrations_,and _ForcedEvents_ go into equally named folders in "_BATTLETECH\MODS\BT_Extended_Timeline_" folder.
 
 **Bit more detailed explanation:** 
 
